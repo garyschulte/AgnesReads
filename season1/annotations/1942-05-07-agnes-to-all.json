@@ -3,5 +3,10 @@
     "highlight": "I had killed Robert's pet goat",
     "note": "This is the infamous goat incident",
     "name": "Anonymous"
+  },
+  "issue-1": {
+    "highlight": "This is practically the first study hall",
+    "note": "test annotation",
+    "name": "the dude testing"
   }
 }
