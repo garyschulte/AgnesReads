@@ -3,5 +3,10 @@
     "highlight": "I had killed Robert's pet goat",
     "note": "This is the infamous goat incident",
     "name": "Anonymous"
+  },
+  "issue-3": {
+    "highlight": "dy hall I",
+    "note": "test overlap note",
+    "name": "another user"
   }
 }
